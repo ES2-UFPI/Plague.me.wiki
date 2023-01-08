@@ -19,13 +19,29 @@ O Plague é uma plataforma para sistemas Web desenvolvida utilizando Ruby on Rai
 4. [Instale o Git for Windows](https://gitforwindows.org)
 
 # Primeiro programa em Ruby on Rails
-1.
-2.
-3.
-4.
+## Linux (Ubuntu)
+
+## MacOS
+
+## Windows
 
 # Persistência com PostgreSQL
+## Linux (Ubuntu)
+
+## MacOS
+
+## Windows
 
 # Comunicação com HTTP
+## Linux (Ubuntu)
+
+## MacOS
+
+## Windows
 
 # Steam Web APIs
+## Linux (Ubuntu)
+
+## MacOS
+
+## Windows
