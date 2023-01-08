@@ -1,3 +1,6 @@
+<!-- # Vídeo -->
+<!-- [![Descrição](Link para uma imagem/print do vídeo)](Link do vídeo "Título do Vídeo") -->
+
 # Introdução
 Seja bem-vindo ao tutorial de comunicação com servidor com HTTP!
 
