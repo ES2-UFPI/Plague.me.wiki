@@ -1,5 +1,13 @@
-# Linux (Ubuntu)
+# Introdução
+Seja bem-vindo ao tutorial de persistência no servidor com PostgreSQL.
 
-# MacOS
+# O que é o PostgreSQL?
 
-# Windows
+# Configurando o ambiente
+## Pré-requisitos
+
+## Instalando dependências
+
+# Estrutura adotada
+
+# Requisições
