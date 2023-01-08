@@ -3,9 +3,9 @@ O Plague é uma plataforma para sistemas Web desenvolvida utilizando Ruby on Rai
 # Visão geral
 - [Configuração do ambiente]()
 - [Primeiro programa em Ruby on Rails]()
-- [Tutorial 3]()
-- [Tutorial 4]()
-- [Tutorial 5]()
+- [Persistência com PostgreSQL]()
+- [Comunicação com HTTP]()
+- [Steam Web APIs]()
 
 # Configuração do ambiente
 1. [Instale o Virtual Studio Code](https://code.visualstudio.com/download)
@@ -24,8 +24,8 @@ O Plague é uma plataforma para sistemas Web desenvolvida utilizando Ruby on Rai
 3.
 4.
 
-# Tutorial 3
+# Persistência com PostgreSQL
 
-# Tutorial 4
+# Comunicação com HTTP
 
-# Tutorial 5
+# Steam Web APIs
