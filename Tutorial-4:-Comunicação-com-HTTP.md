@@ -1,5 +1,8 @@
-# Linux (Ubuntu)
+# Introdução
+Seja bem-vindo ao tutorial de comunicação com servidor com HTTP!
 
-# MacOS
+# O que é o HTTP?
 
-# Windows
+# Como funciona?
+
+# Como efetuar a comunicação com servidor?
