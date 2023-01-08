@@ -1,5 +1,5 @@
-# Linux (Ubuntu)
+# Introdução
 
-# MacOS
+# O que são as Steam Web APIs?
 
-# Windows
+# Como utilizá-las?
