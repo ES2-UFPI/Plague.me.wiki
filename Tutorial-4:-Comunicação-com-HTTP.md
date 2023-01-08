@@ -1,3 +1,5 @@
+<!-- Aluna responsável: Ana Carolina S. Dias -->
+
 <!-- # Vídeo -->
 <!-- [![Descrição](Link para uma imagem/print do vídeo)](Link do vídeo "Título do Vídeo") -->
 
