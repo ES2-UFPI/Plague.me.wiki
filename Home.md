@@ -18,7 +18,9 @@ Responda essa atividade informando o link p/ a wiki dos tutorias assim que essa 
 Bem vindo à wiki do projeto Plagueme, um projeto sobre a prática de bons usos de técnicas de desenvolvimento de software em equipe visando a entrega de um protótipo funcional e de qualidade transpassando por todas as etapas de um desenvolvimento real simulado.
 
 Faremos uso das seguintes tecnologias:
+
 ![VSCode](https://badgen.net/badge/icon/visualstudio?icon=visualstudio&label) ![Vagrant](https://badgen.net/badge/vagrant/blue?icon=maven)
+
 # Documentação
 + [Arquitetura do Software](https://github.com/ES2-UFPI/Plague.me/wiki/Arquitetura-do-Software)
 # Tutoriais
