@@ -28,5 +28,5 @@ no desenvolvimento do projeto Plagueme com a intenção de evadir frustrações 
 1. Visual Studio Code
 2. Oracle VirtualBox
 3. Vagrant
-4. Git for Windwos
+4. Git for Windows
 + Exemplos
