@@ -15,15 +15,16 @@ O tutorial deve ser construído na wiki do projeto. Pode ter links p/ se aprofun
  
 
 Responda essa atividade informando o link p/ a wiki dos tutorias assim que essa estiver pronta.
+
 # Documentação
 + [Arquitetura do Software](https://github.com/ES2-UFPI/Plague.me/wiki/Arquitetura-do-Software)
 # Tutoriais
 ## Preparação do Ambiente de Trabalho
 ### Aplicações de desenvolvimento
-Existem três principais modelos de preparação do ambiente de desenvolvimento em equipe: 
-      -Local
-      -Cloud
-      -Virtual
+ Existem três principais modelos de preparação do ambiente de desenvolvimento em equipe: 
+- Local
+- Cloud
+- Virtual
 no desenvolvimento do projeto Plagueme com a intenção de evadir frustrações com erros, bugs e falhas de caráter técnicos, como versionamento das ferramentas de desenvolvimento, discrepâncias de sistemas operacionais, hardware e drivers do ambiente de desenvolvimento individual de cada um dos integrantes do grupo, optaremos pelo uso de um ambiente virtual de desenvolvimento utilizando as aplicações Oracle VirtualBox e a ferramenta Vagrant para versionamento e portabilidade de máquinas virtuais.
 1. Visual Studio Code
 2. Oracle VirtualBox
