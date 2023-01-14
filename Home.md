@@ -23,6 +23,7 @@ Faremos uso das seguintes tecnologias:
 
 # Documentação
 + [Arquitetura do Software](https://github.com/ES2-UFPI/Plague.me/wiki/Arquitetura-do-Software)
++ [Requisitos do Software](https://docs.google.com/document/d/1H2PzYjt-ckxlL-beoLZcH5NNkXQGzvjDorVIuAvzAWw/edit?usp=sharing)
 # Tutoriais
 ## Preparação do Ambiente de Trabalho
 ### Aplicações de desenvolvimento
