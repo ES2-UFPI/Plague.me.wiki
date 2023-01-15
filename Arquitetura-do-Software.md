@@ -20,6 +20,7 @@ Esse framework utiliza o padrão de arquitetura MVC (Model, View e Controller), 
 - View: a camada visual, responsável apenas por exibir os dados;
 - Controller: essa camada recebe as solicitações do cliente, consulta no model o que está sendo pedido e envia para o view o resultado, é basicamente uma camada intermediária.
 
+![](https://cdn.discordapp.com/attachments/1043696116820095138/1061814043758833754/image.png)
 
 Cada equipe deverá documentar o projeto de sua solução de SW na wiki do seu repositório GitHub.  Esse projeto, que será resumido através da definição arquitetural do sistema, deverá contemplar no mínimo os seguintes pontos:
 
