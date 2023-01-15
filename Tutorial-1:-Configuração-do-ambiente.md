@@ -1,8 +1,8 @@
 <!-- # Vídeo -->
 <!-- [![Descrição](Link para uma imagem/print do vídeo)](Link do vídeo "Título do Vídeo") -->
-Os passos deste tutorial abordarão cada uma das etapas para a instalação das dependências para o início do desenvolvimento de forma detalhada, acessível imaginando uma máquina limpa (sem instalações prévias das ferramentas). Caso julgue necessário, o usuário poderá pular etapas tendo ciência e responsabilidade pelo solucionamento do possível aparecimento de erros.
+ Os passos deste tutorial abordarão cada uma das etapas para a instalação das dependências para o início do desenvolvimento de forma detalhada, acessível imaginando uma máquina limpa (sem instalações prévias das ferramentas). Caso julgue necessário, o usuário poderá pular etapas tendo ciência e responsabilidade pelo solucionamento do possível aparecimento de erros.
 # 1. Instale o Visual Studio Code
-Recomendamos o uso do VsCode para fins de padronização de trabalho de desenvolvimento no projeto, proporcionando uma interação e suporte da equipe mais rápido e harmônico.
+ Recomendamos o uso do VsCode para fins de padronização de trabalho de desenvolvimento no projeto, proporcionando uma interação e suporte da equipe mais rápido e harmônico.
 
 A instalação é simples. Basta fazer o download do instalador adequado para o seu sistema operacional e avançar as etapas de instalação. 
 
@@ -20,7 +20,7 @@ Ademais, temos novamente uma instalação simples, não há necessidade de confi
 Caso necessite de mais suporte na instalação, segue um [vídeo tutorial básico](https://www.youtube.com/watch?v=Bd8GSulc4pc)
 
 # 3. Instalando o Vagrant
- O Vagrant define-se como um software open-source usado para criar, compartilhar, versionar e manipular ambientes de desenvolvimento portáteis em máquinas virtuais. O Vagrant proporciona a automatização dos processos de download, instalação, compartilhamento, versionamento, acesso e inicialização dos ambientes de desenvolvimento, é por meio dele que será possível manipular o VirtualBox por linhas de comando.
+ O Vagrant define-se como um software open-source usado para criar, compartilhar, versionar e manipular ambientes de desenvolvimento portáteis em máquinas virtuais. O Vagrant proporciona a automatização dos processos de download, instalação, compartilhamento, versionamento, acesso e inicialização dos ambientes de desenvolvimento, é por meio dele que será possível manipular o VirtualBox por linhas de comando. Além de proporcionar a funcionalidade de utilizarmos o Visual Studio Code como IDE da máquina virtual, manipulando arquivos, sem a necessidade de configuração de pasta de compartilhamento entre ambiente físico e virtual.
 
 Faça o download do Vagrant no seguinte endereço contendo os links e instruções de download para cada sistema: 
 + https://developer.hashicorp.com/vagrant/downloads 
