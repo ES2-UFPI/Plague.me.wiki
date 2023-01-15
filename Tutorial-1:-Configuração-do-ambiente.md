@@ -1,8 +1,17 @@
 <!-- # Vídeo -->
 <!-- [![Descrição](Link para uma imagem/print do vídeo)](Link do vídeo "Título do Vídeo") -->
 Os passos deste tutorial abordarão cada uma das etapas para a instalação das dependências para o início do desenvolvimento de forma detalhada, acessível imaginando uma máquina limpa (sem instalações prévias das ferramentas). Caso julgue necessário, o usuário poderá pular etapas tendo ciência e responsabilidade pelo solucionamento do possível aparecimento de erros.
-# 1. Instalando o Visual Studio Code
+# 1. Instale o Visual Studio Code
+Recomendamos o uso do VsCode para fins de padronização de trabalho de desenvolvimento no projeto, proporcionando uma interação e suporte da equipe mais rápido e harmônico.
+
+A instalação é simples. Basta fazer o download do instalador mais adequado para o seu sistema operacional e avançar as etapas de instalação. O link para download da IDE está disponível [aqui](https://code.visualstudio.com), mas caso necessite de mais instruções, segue um [video tutorial básico](https://www.youtube.com/watch?v=49K-Zxc8A7A)
+* Adicionalmente recomendamos a instalação das extensões **Material Icon Theme** e **Simple Ruby ERB**
 # 2. Instalando o Oracle VirtualBox
+O Oracle VirtualBox é um poderoso software de virtualização que servirá de plataforma para o uso do ambiente de desenvolvimento uniformizado para o desenvolvimento do projeto da disciplina.
++ Atenção!
+ É possível que o usuário nunca tenha lidado com a criação e utilização de uma máquina virtual. Verifique se sua máquina está com a tecnologia de virtualização habilitada na BIOS ou mesmo que esta incompatível com a mesma. [Veja como](https://www.youtube.com/watch?v=QTTGA4u7azE)  
+Ademais, temos novamente uma instalação simples, não há necessidade de configuração. 
+
 # 3. Instalando o Vagrant
 # 4. Instalando o Git 
  ## Para Linux (Ubuntu)
