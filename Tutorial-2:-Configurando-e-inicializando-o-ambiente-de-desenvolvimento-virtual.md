@@ -1,3 +1,5 @@
+Video  tutorial por Thiago Brito: https://youtu.be/CN13o1qSuYc
+
 Primeiramente abra o Visual Studio Code
 Abra um workspace em alguma pasta coveniente 
 Abra o terminal com ctrl + ' 
@@ -64,9 +66,5 @@ e
 para verificar o sucesso da ação.
 
 Isso é basicamente o uso padrão do vagrant para utilização de máquinas virtuais, fácil e rápido.
-
-Video Tutorial por Thiago Brito:
-
-
 
 
