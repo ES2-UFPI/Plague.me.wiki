@@ -1,5 +1,7 @@
 Welcome to the Plague.me wiki!
 
+O produto Plague.me visa auxiliar o público gamer a organizar os jogos que possui ou deseja obter através de uma interface web simples, intuitiva e divertida de usar. Proporciona uma forma de administrar suas coleções, compartilhar suas experiências, plataformas e títulos possuídos, interagir com outros usuários, além de ajudá-los a pesquisar sobre, receber indicações e comprar os títulos de jogos eletrônicos que lhe interessam.
+
 Cada grupo deverá fazer tutoriais das tecnologias que escolheram para desenvolver seu software. O objetivo desse tutorial é prover material básico necessário p/ que os membros da equipe tenham conhecimento suficiente p/ começar a desenvolver as atividades utilizando as tecnologias necessárias. São exemplos de conteúdos mínimos a serem cobertos:
 
 1. Preparação do Ambiente de Trabalho (instalações de ferramentas e APIs necessárias p/ o desenvolvimento utilizando as tecnologias selecionadas).
@@ -40,11 +42,5 @@ Faremos uso das seguintes tecnologias:
 2. Inicialização e configuração do **ambiente de desenvolvimento virtual**
 
 Utilizaremos a linguagem de programação Ruby Javascript, HTML5, framework Ruby on Rails, PostgreSQL, Sass, Bootstrap, Puma e por último será deployed no Heroku
-
-### Instalando 
-1. [Visual Studio Code]
-2. [Oracle VirtualBox]
-3. [Vagrant]
-4. [Git for Windows]
 
 + Exemplos
