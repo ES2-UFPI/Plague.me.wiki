@@ -4,7 +4,7 @@ Nosso projeto visa auxiliar o público gamer a organizar os jogos que possui ou 
 
 Faremos uso das seguintes tecnologias:
 
-![VSCode](https://badgen.net/badge/icon/visualstudio?icon=visualstudio&label) ![Vagrant](https://badgen.net/badge/vagrant/blue?icon=maven) ![Ruby](https://badgen.net/rubygems/n/rails) 
+![VSCode](https://badgen.net/badge/icon/visualstudio?icon=visualstudio&label) ![Vagrant](https://badgen.net/badge/vagrant/blue?icon=maven) ![Ruby](https://badgen.net/rubygems/n/rails) <!-- outros badges pra colocar: Heroku, PostgreSQL, Ruby em si, ... -->
 
 # Documentação
 + [Arquitetura do Software](https://github.com/ES2-UFPI/Plague.me/wiki/Arquitetura-do-Software)
