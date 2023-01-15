@@ -32,9 +32,14 @@ Faremos uso das seguintes tecnologias:
  * Nuvem
  * Virtual
 
- A equipe do projeto Plagueme optará pelo desenvolvimento em ambiente virtual visando evitar frustrações e morosidade com erros, bugs e falhas de caráter técnicos, como versionamento das ferramentas de desenvolvimento, discrepâncias de sistemas operacionais, hardware e drivers, assim como a repetição do procedimento de instalação das dependências do ambiente de desenvolvimento individual de cada um dos integrantes do grupo, optaremos pelo uso de um ambiente virtual uniforme de desenvolvimento utilizando as aplicações Oracle VirtualBox e a ferramenta Vagrant para versionamento e portabilidade de máquinas virtuais tornando possível diminuir o número de vezes que o procedimento de instalação de bibliotecas deverá ser realizade de N número de integrantes para uma única vez.
+ A equipe do projeto Plagueme optará pelo desenvolvimento em ambiente virtual visando evitar frustrações e morosidade com erros, bugs e falhas de caráter técnicos, como versionamento das ferramentas de desenvolvimento, discrepâncias de sistemas operacionais, hardware e drivers, assim como a repetição do procedimento de instalação das dependências do ambiente de desenvolvimento individual de cada um dos integrantes do grupo.
+ Utilizando as aplicações Oracle VirtualBox e a ferramenta Vagrant para versionamento e portabilidade de máquinas virtuais será possível diminuir o número de vezes que o procedimento de instalação de bibliotecas deverá ser realizade de N número de integrantes para uma única vez. 
+ Portanto, a montagem do ambiente de desenvolvimento compreenderá 2 etapas:
 
-Utilizaremos a linguagem de programação Ruby Javascript, HTML5, framework Ruby on Rails, PostgreSQL
+1. Estruturação do **ambiente de desenvolvimento local**
+2. Inicialização e configuração do **ambiente de desenvolvimento virtual**
+
+Utilizaremos a linguagem de programação Ruby Javascript, HTML5, framework Ruby on Rails, PostgreSQL, Sass, Bootstrap, Puma e por último será deployed no Heroku
 
 ### Instalando 
 1. [Visual Studio Code]
