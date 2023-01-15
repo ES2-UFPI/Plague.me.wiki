@@ -14,6 +14,13 @@ Destoando do padrão comum, para garantir critérios de segurança e confiabilid
 # Diagrama de implantação
 
 # Definição Tecnológica
+O Plagueme é uma aplicação web desenvolvida com o auxílio do Ruby on Rails, um framework livre escrito em Ruby que permite a otimização no desenvolvimento de sites orientados a banco de dados, que é o caso da nossa aplicação. 
+Esse framework utiliza o padrão de arquitetura MVC (Model, View e Controller), que se divide da seguinte forma:
+- Model: a camada lógica da aplicação que é responsável por gerenciar os dados;
+- View: a camada visual, responsável apenas por exibir os dados;
+- Controller: essa camada recebe as solicitações do cliente, consulta no model o que está sendo pedido e envia para o view o resultado, é basicamente uma camada intermediária.
+
+
 Cada equipe deverá documentar o projeto de sua solução de SW na wiki do seu repositório GitHub.  Esse projeto, que será resumido através da definição arquitetural do sistema, deverá contemplar no mínimo os seguintes pontos:
 
 Visão geral: organização top-down, contemplando a divisão em módulos/sub-sistemas, bem como regras de comunicação entre esses módulos. Adicionalmente, também deve ser documentado o uso de bibliotecas e outros módulos de terceiros, bem como possíveis comunicações com outro sistemas. Padrões arquiteturais podem ser utilizados como referência. Nesse caso, mencionar o padrão adotado e descrever como foi adaptado.
