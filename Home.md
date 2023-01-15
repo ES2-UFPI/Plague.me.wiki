@@ -18,13 +18,4 @@ Faremos uso das seguintes tecnologias:
 + [Steam Web APIs](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-5:-Steam-Web-APIs)
 + [Comunicação com HTTP](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-de-Comunica%C3%A7%C3%A3o-com-HTTP)
 
- A equipe do projeto Plagueme optará pelo desenvolvimento em ambiente virtual visando evitar frustrações e morosidade com erros, bugs e falhas de caráter técnicos, como versionamento das ferramentas de desenvolvimento, discrepâncias de sistemas operacionais, hardware e drivers, assim como a repetição do procedimento de instalação das dependências do ambiente de desenvolvimento individual de cada um dos integrantes do grupo.
- Utilizando as aplicações Oracle VirtualBox e a ferramenta Vagrant para versionamento e portabilidade de máquinas virtuais será possível diminuir o número de vezes que o procedimento de instalação de bibliotecas deverá ser realizade de N número de integrantes para uma única vez. 
- Portanto, a montagem do ambiente de desenvolvimento compreenderá 2 etapas:
 
-1. [Estruturação do **ambiente de desenvolvimento local**](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-1:-Estruturando-o-ambiente-de-desenvolvimento-local)
-2. [Inicialização e configuração do **ambiente de desenvolvimento virtual**](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-2:-Configurando-e-inicializando-o-ambiente-de-desenvolvimento-virtual)
-
-Utilizaremos a linguagem de programação Ruby Javascript, HTML5, framework Ruby on Rails, PostgreSQL, Sass, Bootstrap, Puma e por último será deployed no Heroku
-
-+ Exemplos
