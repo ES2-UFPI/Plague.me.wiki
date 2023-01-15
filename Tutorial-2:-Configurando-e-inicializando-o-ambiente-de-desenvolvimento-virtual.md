@@ -6,7 +6,9 @@ Agora faremos uso do vagrant. Para o desenvolvimento do projeto faremos uso de u
 
 https://app.vagrantup.com/ubuntu/boxes/bionic64
 
-Entretanto, esta é uma máquina virtual de instalação limpa. Para acelerar o procedimento do início do desenvolvimento, já há uma máquina que fora trabalhada instalando pacotes e ferramentas necessárias para trabalhar no projeto dentre estes:
+Entretanto, esta é uma máquina virtual de instalação limpa. 
+
+Para acelerar o procedimento do início do desenvolvimento, já há uma máquina que fora trabalhada instalando pacotes e ferramentas necessárias para trabalhar no projeto dentre estes:
  + Node.js
  + PostgreSQL
  + MySQL
@@ -18,7 +20,10 @@ Entretanto, esta é uma máquina virtual de instalação limpa. Para acelerar o 
  + Git
 Além de muitas outras bibliotecas e dependências.
 
-Esta máquina está disponível no link: https://app.vagrantup.com/thiagoexe/boxes/rubyFreshStart
+Esta máquina está disponível no link: 
+
+https://app.vagrantup.com/thiagoexe/boxes/rubyFreshStart
+
 Voltando ao Visual Studio Code, como instruído na página a instalação é simples. Basta que no terminal digite o comando
 
 `vagrant init thiagoexe/rubyFreshStart`
