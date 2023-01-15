@@ -109,12 +109,25 @@ Criar uma aplicação CRUD em rails como exemplo é simples.
 
 Depois de fechar o servidor e ainda na pasta da aplicação exemplo, usaremos o comando rails 
 
-`rails generate scaffold frutum nome:string,desc:string`
+`rails generate scaffold Fruit nome:string desc:string`
 
 E o rails se encarregará de criar dentro da pasta app views, models e controllers para o nosso CRUD, assim como tabelas para o banco de dados. Entretanto as tabelas não estão no banco de dados ainda. Elas apenas foram escritas em código Ruby e podem ser visualizadas na pasta exemplo/db/migrate.
 
 Para criar as tabelas e termos a aplicação com persistência no servidor funcionando, precisamos executar a rotina:
+
 ```
 rails db:create
 rails db:migrate
 ```
+depois inicie o servidor com 
+
+`rails s -b 0.0.0.0 -p 3000`
+
+E a página aparentará a mesma, entretanto na barra de endereços, alterando a rota para 
+
+`http://localhost:3000/fruits`
+
+Terá disponível a seguinte tela:
+![](https://github.com/ES2-UFPI/Plague.me/blob/e353c8f5eac1d0d7d62c2e650bc2dadef1a07385/imagem_2023-01-15_181933364.png)
+
+Pronto! Basta preencher o formulário e salvando as suas entradas de frutas persistirão mesmo após a finalização do servidor!. 
