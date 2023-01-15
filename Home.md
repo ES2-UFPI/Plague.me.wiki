@@ -38,8 +38,8 @@ Faremos uso das seguintes tecnologias:
  Utilizando as aplicações Oracle VirtualBox e a ferramenta Vagrant para versionamento e portabilidade de máquinas virtuais será possível diminuir o número de vezes que o procedimento de instalação de bibliotecas deverá ser realizade de N número de integrantes para uma única vez. 
  Portanto, a montagem do ambiente de desenvolvimento compreenderá 2 etapas:
 
-1. Estruturação do **ambiente de desenvolvimento local**
-2. Inicialização e configuração do **ambiente de desenvolvimento virtual**
+1. [Estruturação do **ambiente de desenvolvimento local**](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-1:-Estruturando-o-ambiente-de-desenvolvimento-local)
+2. [Inicialização e configuração do **ambiente de desenvolvimento virtual**](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-2:-Configurando-e-inicializando-o-ambiente-de-desenvolvimento-virtual)
 
 Utilizaremos a linguagem de programação Ruby Javascript, HTML5, framework Ruby on Rails, PostgreSQL, Sass, Bootstrap, Puma e por último será deployed no Heroku
 
