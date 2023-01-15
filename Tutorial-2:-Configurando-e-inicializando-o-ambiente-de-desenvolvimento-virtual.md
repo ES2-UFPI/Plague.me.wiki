@@ -1,4 +1,4 @@
-Video  tutorial por Thiago Brito: https://youtu.be/CN13o1qSuYc
+**Video tutorial por Thiago Brito:** https://youtu.be/CN13o1qSuYc
 
 Primeiramente abra o Visual Studio Code
 Abra um workspace em alguma pasta coveniente 
