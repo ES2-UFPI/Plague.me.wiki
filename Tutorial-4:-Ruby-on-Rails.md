@@ -128,6 +128,7 @@ E a página aparentará a mesma, entretanto na barra de endereços, alterando a 
 `http://localhost:3000/fruits`
 
 Terá disponível a seguinte tela:
+
 ![](https://github.com/ES2-UFPI/Plague.me/blob/e353c8f5eac1d0d7d62c2e650bc2dadef1a07385/imagem_2023-01-15_181933364.png)
 
 Pronto! Basta preencher o formulário e salvando as suas entradas de frutas persistirão mesmo após a finalização do servidor!. 
