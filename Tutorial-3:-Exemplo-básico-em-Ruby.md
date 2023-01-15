@@ -1,9 +1,9 @@
-Bem vindo ao tutorial básico em Ruby. 
+Bem vindo ao tutorial básico em Ruby.
+tutorial em vídeo por Thiago Brito: https://www.youtube.com/watch?v=CN13o1qSuYc
+
 O Ruby criado por Yakihito Yamamoto buscava disponibilizar uma linguagem prática, que facilitasse a vida do programador. Conhecida como o melhor amigo do desenvolvedor, Ruby é uma linguagem de programação rápida e fácil que segue convenções de padrões, fácil de incluir mudanças, altamente documentada com uma gigantesca comunidade ativa, altamente documentado, fácil de ler, orientada a testes e open source, ufa. 
 
 Ruby é uma linguagem interpretada, multiparadigma, dinâmica, open source, simples, produtiva, elegante e de fácil leitura e escrita. No Ruby as bibliotecas são nomeadas Gems ou 'gemas' em português e alimentadas pela comunidade, proporcionam um desenvolvimento de busca facilitada pela peça de código buscada pelos desenvolvedores. 
-
-Nesse link está disponível um tutorial em vídeo por Thiago Brito: https://www.youtube.com/watch?v=CN13o1qSuYc
 
 A seguir trabalharemos lições rápidas demonstrando a sintaxe básica de Ruby. Utilizando a máquina virtual que foi ensinado nos tutoriais anteriores, faremos uso Interactive Ruby Shell - IRB, um interpretador de funções ruby dentro do terminal.
 com a máquina virtual iniciada e acessada por ssh basta digitar o comando
