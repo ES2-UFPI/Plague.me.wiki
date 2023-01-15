@@ -1,8 +1,9 @@
+Vídeo tutorial por Thiago Brito: https://youtu.be/iYFsaT1XRB8
+
 # Introdução
 Primeiro programa em Ruby on Rails. O grupo opta por utilizar **Vagrant** e **VirtualBox** para padronizar e versionar o desenvolvimento entre as diferentes máquinas dos integrantes.
 
-Vídeo tutorial:
-https://youtu.be/iYFsaT1XRB8
+
 
 # O que é o Ruby on Rails?
 O Ruby on Rails é um framework full-stack de desenvolvimento web opinativo, oferecendo ferramentas e suporte para desenvolvedores e sua comunidade desenvolverem aplicações web RESTful otimizadas e responsivas no padrão MVC. 
