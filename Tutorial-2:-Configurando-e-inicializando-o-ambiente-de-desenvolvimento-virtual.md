@@ -34,7 +34,8 @@ e o Vagrant se encarregará de fazer o download, instalação e provisionamento 
 Lidaremos com o desenvolvimento apenas no ambiente virtual da máquina.
 Atenção!! Caso ocorra algum erro no processo de download, verifique se seu antivirus está ativo e desabilite-o somente durante o processo de instalação e o download ocorrerá normalmente. Não há risco envolvido, essa situação ocorre para que terceiros não executem código malicioso de download e upload a partir da sua máquina remotamente, o que não é o caso.
 
-Após o termino do procedimento, você pode verificar o funcionamento das máquinas virtuais no seu computador por meio do comando 
+Após o termino do procedimento, você pode verificar o funcionamento das máquinas virtuais no seu computador por meio do comando
+ 
 `vagrant global-status`
 
 Caso deseje pode verificar a mesma informação na aplicação do VirtualBox
