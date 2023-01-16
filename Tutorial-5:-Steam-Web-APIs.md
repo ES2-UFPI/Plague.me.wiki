@@ -6,5 +6,6 @@ O Steam possui uma web API que permite que os recursos do Steamworks sejam acess
 
 # Como utilizá-las?
 ## Passo 1: Obtendo a chave Steam Web API
+Para que a pessoa obtenha autenticação afim de utilizar o Steam Web API ela deve registrar seu domínio em um site fornecido pela própria Steam: https://steamcommunity.com/dev/apikey .
 ## Passo 2: Escrevendo o servidor
 ## Passo 3: Escrevendo o lado do cliente com AJAX
