@@ -9,6 +9,7 @@ Faremos uso das seguintes tecnologias:
 # Documentação
 + [Arquitetura do Software](https://github.com/ES2-UFPI/Plague.me/wiki/Arquitetura-do-Software)
 + [Requisitos do Software](https://docs.google.com/document/d/1H2PzYjt-ckxlL-beoLZcH5NNkXQGzvjDorVIuAvzAWw/edit?usp=sharing)
++ [Product Backlog](https://docs.google.com/spreadsheets/d/1KyjLX-Wd-54WD4zfB7u9untKN5Biu7rRYtMCibx4yOc/edit?usp=sharing)
 
 # Tutoriais
 + [1. Estruturando o ambiente de desenvolvimento local](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-1:-Estruturando-o-ambiente-de-desenvolvimento-local)
