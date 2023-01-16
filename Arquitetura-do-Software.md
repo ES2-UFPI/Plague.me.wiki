@@ -45,18 +45,3 @@ As tecnologias utilizadas no projeto são como segue:
 | Deploy       | Heroku         |
 
 O Plagueme é uma aplicação web desenvolvida com o auxílio do Ruby on Rails, um framework livre escrito em Ruby que permite a otimização no desenvolvimento de sites orientados a banco de dados, que é o caso da nossa aplicação. O *front-end* será implementado utilizando [SASS](https://sass-lang.com) e [Bootstrap](https://getbootstrap.com). O *back-end* será responsável por realizar a comunicação entre o banco de dados [PostgreSQL](https://www.postgresql.org), que realizará a persistência de dados, e o site web. A comunicação será feita por meio de requisições HTTP, por se adequar melhor ao framework e ser de fácil envio e baixo custo. O deploy será feito na plataforma de nuvem [Heroku](https://www.heroku.com).
-
-<!-- COMENTADO.
-![](https://cdn.discordapp.com/attachments/1043696116820095138/1061814043758833754/image.png)
-
-Como preencher os campos requisitados:
-
-Visão geral: organização top-down, contemplando a divisão em módulos/sub-sistemas, bem como regras de comunicação entre esses módulos. Adicionalmente, também deve ser documentado o uso de bibliotecas e outros módulos de terceiros, bem como possíveis comunicações com outro sistemas. Padrões arquiteturais podem ser utilizados como referência. Nesse caso, mencionar o padrão adotado e descrever como foi adaptado.
-
-Detalhamento dos módulos: descrição e definição das funcionalidade providas por cada módulo. De forma a melhor ilustrar as funcionalidades de tais módulos, devem ser apresentanda suas classes através de diagramas (classe, sequência, atividades, etc). Esse detalhamento não precisa ser feito p/ todas as funcionalidades providas em cada módulo, mas é interessante ser realizado p/ as principais/críticas ou aquelas que requerem um melhor detalhamento p/ sua compreensão. Cenários em que foram utilizados padrões de projeto (como Singleton, Facade, Factory, etc.), devem ser identificados. Lembrando que o uso de padrões de projeto é obrigatório. Pelo menos 2.
-
-Diagrama de implantação: detalhamento de como cada parte do sistema deverá ser mapeada fisicamente de forma a atender requisitos funcionais e não funcionais da aplicação. Além de um diagrama, uma descrição textual pode ser interessante p/ o adequado entendimento.
-
-Definição Tecnológica: deve informar e motivar tecnologias/frameworks a serem adotadas no desenvolvimento da aplicação.  Exemplo: linguagem de programação, frameworks (react, flutter, ionic, vue, django, etc), banco de dados, etc.
-
--->
