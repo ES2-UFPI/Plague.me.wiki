@@ -12,7 +12,7 @@ O Oracle VirtualBox é um poderoso software de virtualização que servirá de p
 
 > **Atenção!** É possível que o usuário nunca tenha lidado com a criação e utilização de uma máquina virtual. Verifique se sua máquina está com a tecnologia de virtualização habilitada na BIOS ou mesmo que esta incompatível com a mesma. [Veja como neste vídeo](https://www.youtube.com/watch?v=QTTGA4u7azE).
 
-Ademais, temos novamente uma instalação simples, não há necessidade de configuração. Faça o download do VirtualBox [aqui](https://www.virtualbox.org/wiki/Downloads). Caso necessite de mais suporte na instalação, segue um [vídeo tutorial básico](https://www.youtube.com/watch?v=Bd8GSulc4pc).
+Ademais, temos novamente uma instalação simples, não há necessidade de configuração. Faça o download do VirtualBox [aqui](https://www.virtualbox.org/wiki/Downloads). Caso necessite de mais suporte na instalação, segue um [vídeo tutorial básico](https://youtu.be/aWU4y7IeAiw) apresentado pela aluna Isabela Martins.
 
 # Instalando o Vagrant
 O Vagrant é um software open-source usado para criar, compartilhar, versionar e manipular ambientes de desenvolvimento portáteis em máquinas virtuais. Ele proporciona a automatização dos processos de download, instalação, compartilhamento, versionamento, acesso e inicialização dos ambientes de desenvolvimento. É por meio dele que será possível manipular o VirtualBox por linhas de comando. Além de proporcionar a funcionalidade de utilizarmos o Visual Studio Code como IDE da máquina virtual, manipulando arquivos, sem a necessidade de configuração de pasta de compartilhamento entre ambiente físico e virtual.
