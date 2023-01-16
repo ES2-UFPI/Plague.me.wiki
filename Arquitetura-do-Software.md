@@ -22,6 +22,12 @@ O PostgreSQL é um sistema de gerenciamento de banco de dados relacional (SGBDR)
 
 # Diagrama de implantação
 
+![aee33e81-662e-4da7-b79f-8443411130ac](https://user-images.githubusercontent.com/83315021/212576220-ad47dc50-b61c-40bf-ba80-621715455afb.jpg)
+
+A aplicação Web (cliente) se comunicará com o servidor através de requisições HTTP. O servidor, por sua vez, irá se comunicar com o banco de dados (PostgreSQL), que está implantado separadamente, por meio do protocolo TCP/IP. Dessa forma, quaisquer alterações no cliente, servidor da aplicação ou banco de dados não afetam diretamente as outras camadas, desde que bem definidas as independências.
+
+Além disso, o servidor da aplicação Plagueme se comunica com servidores Steam por meio de portas API também utilizando o protocolo HTTP.
+
 # Definição Tecnológica
 As tecnologias utilizadas no projeto são como segue:
 |              | Tecnologia     |
