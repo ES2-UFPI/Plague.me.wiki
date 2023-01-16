@@ -11,14 +11,14 @@ O padrão de arquitetura MVC (Model, View e Controller) se divide da seguinte fo
 Destoando do padrão comum, para garantir critérios de segurança e confiabilidade, todo contato do módulo View com o Database é intermediado por ambos *Controller* e *Model*. Superficialmente, esse formato, se respeitado, já evita a construção de muitas vulnerabilidades de aplicações como *SQL Injections*, permitindo uma escrita de código mais sóbria e organizada.
 
 # Detalhamento dos módulos
-## Modelo (Lógica da aplicação)
-Em uma configuração padrão, um modelo em Rails é mapeado para uma tabela em um banco de dados e para um arquivo Ruby.
+## Modelo, Visualização e Controlador
+O Ruby on Rails se encarrega dessa parte da arquitetura do projeto mais o roteamento (identifica as URLs e direciona as requisições para o controlador específico). Um modelo em Rails e o controlador são sempre arquivos .rb, e uma visualização, um arquivo .erb.
 
-## Visualização (Camada de apresentação)
-O Sass é o template CSS padrão para Rails desde a versão 3.1.
+## Persistência (Banco de Dados)
+O PostgreSQL é um sistema de gerenciamento de banco de dados relacional (SGBDR). Ele é *open-source* e suporta grande parte do padrão SQL e oferece diversas *features* modernas consideradas importantes para o desenvolvimento do projeto.
 
-## Controlador (Camada de controle)
-Um controlador é um componente do lado do servidor do Rails que responde a solicitações externas do servidor da Web para o aplicativo, determinando qual arquivo de exibição renderizar. O controlador também pode ter que consultar um ou mais modelos para obter informações e passá-las para a visualização.
+## Servidor Web
+
 
 # Diagrama de implantação
 
