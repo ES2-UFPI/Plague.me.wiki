@@ -11,11 +11,11 @@ Faremos uso das seguintes tecnologias:
 + [Requisitos do Software](https://docs.google.com/document/d/1H2PzYjt-ckxlL-beoLZcH5NNkXQGzvjDorVIuAvzAWw/edit?usp=sharing)
 
 # Tutoriais
-+ [Estruturando o ambiente de desenvolvimento local](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-1:-Estruturando-o-ambiente-de-desenvolvimento-local)
-+ [Estruturando o ambiente de desenvolvimento virtual](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-2:-Configurando-e-inicializando-o-ambiente-de-desenvolvimento-virtual)
-+ [Exemplo básico em Ruby](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-3:-Exemplo-b%C3%A1sico-em-Ruby)
-+ [Ruby on Rails](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-4:-Ruby-on-Rails)
-+ [Steam Web APIs](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-5:-Steam-Web-APIs)
-+ [Comunicação com HTTP](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-de-Comunica%C3%A7%C3%A3o-com-HTTP)
++ [1. Estruturando o ambiente de desenvolvimento local](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-1:-Estruturando-o-ambiente-de-desenvolvimento-local)
++ [2. Configurando o ambiente de desenvolvimento virtual](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-2:-Configurando-o-ambiente-de-desenvolvimento-virtual)
++ [3. Básico de Ruby](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-3:-Exemplo-b%C3%A1sico-em-Ruby)
++ [4. Ruby on Rails](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-4:-Ruby-on-Rails)
++ [5. Steam Web APIs](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-5:-Steam-Web-APIs)
++ [6. Comunicação com HTTP](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-6:-Comunica%C3%A7%C3%A3o-com-HTTP)
 
 
