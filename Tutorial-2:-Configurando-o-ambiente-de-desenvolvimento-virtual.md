@@ -1,4 +1,7 @@
 # Configuração
+
+**Tutorial em vídeo por Gabriel Dantas:** www.youtube.com/watch?v=6wsOPjJJTCw
+
 Para começar, abra o [Visual Studio Code](https://code.visualstudio.com/download). Crie um *workspace* em uma pasta de sua escolha e abra o terminal com `ctrl + '`. Agora, faremos uso do [Vagrant](https://www.vagrantup.com) e de uma máquina virtual com Ubuntu Linux, obtida no serviço de compartilhamento do Vagrant Cloud [disponível aqui](https://app.vagrantup.com/ubuntu/boxes/bionic64).
 
 Esta é uma máquina virtual de instalação limpa, ou seja, remove resquícios de erros ou arquivos que não são mais usados pelo sistema, de atualizações anteriores ou programas que foram desinstalados. Para acelerar o procedimento do início do desenvolvimento, já existe uma máquina que instalou pacotes, bibliotecas, dependências e ferramentas necessárias para trabalhar no projeto, como por exemplo:
