@@ -21,7 +21,7 @@ O PostgreSQL é um sistema de gerenciamento de banco de dados relacional (SGBDR)
 Responsável por aceitar requisições em HTTP de clientes, geralmente os navegadores, e servi-los com respostas em HTTP.
 
 ## Steam Web API
-As [APIs Web da Steam](https://steamcommunity.com/dev) permite que desenvolvedores usem dados da Steam para diversas finalidades. Algumas das APIs disponíveis são:
+As [APIs Web da Steam](https://steamcommunity.com/dev) permitem que desenvolvedores usem dados da Steam para diversas finalidades. Algumas das APIs disponíveis são:
 + ISteamNews: O Steam fornece métodos para buscar feeds de notícias para cada jogo Steam.
 + ISteamUserStats: O Steam fornece métodos para obter informações estatísticas globais por jogo.
 + ISteamUser: o Steam fornece chamadas de API para fornecer informações sobre os usuários do Steam.
