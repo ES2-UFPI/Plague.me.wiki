@@ -15,7 +15,6 @@ Faremos uso das seguintes tecnologias:
 + [2. Configurando o ambiente de desenvolvimento virtual](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-2:-Configurando-o-ambiente-de-desenvolvimento-virtual)
 + [3. Básico de Ruby](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-3:-Exemplo-b%C3%A1sico-em-Ruby)
 + [4. Ruby on Rails](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-4:-Ruby-on-Rails)
-+ [5. Steam Web APIs](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-5:-Steam-Web-APIs)
-+ [6. Comunicação com HTTP](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-6:-Comunica%C3%A7%C3%A3o-com-HTTP)
++ [5. Comunicação com HTTP](https://github.com/ES2-UFPI/Plague.me/wiki/Tutorial-5:-Comunica%C3%A7%C3%A3o-com-HTTP)
 
 
