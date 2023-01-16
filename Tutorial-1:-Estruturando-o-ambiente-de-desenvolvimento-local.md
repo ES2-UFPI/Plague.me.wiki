@@ -2,7 +2,7 @@
 Os passos deste tutorial abordarão cada uma das etapas para a instalação das dependências para o início do desenvolvimento de forma detalhada e acessível imaginando uma máquina limpa (sem instalações prévias das ferramentas). Caso julgue necessário, o usuário poderá pular etapas tendo ciência e responsabilidade pelo solucionamento do possível aparecimento de erros.
 
 # Instalando o Visual Studio Code
-Recomendamos o uso da IDE VSCode para fins de padronização de trabalho de desenvolvimento no projeto, proporcionando uma interação e suporte da equipe mais rápido e harmônico. A instalação é simples. Basta fazer o download do instalador adequado para o seu sistema operacional e avançar as etapas de instalação. O link para download da IDE está disponível [aqui](https://code.visualstudio.com). Caso necessite de mais instruções, segue um [vídeo tutorial básico](https://youtu.be/i3XkeWaH7Rg).
+Recomendamos o uso da IDE VSCode para fins de padronização de trabalho de desenvolvimento no projeto, proporcionando uma interação e suporte da equipe mais rápido e harmônico. A instalação é simples. Basta fazer o download do instalador adequado para o seu sistema operacional e avançar as etapas de instalação. O link para download da IDE está disponível [aqui](https://code.visualstudio.com). Caso necessite de mais instruções, segue um [vídeo tutorial básico](https://youtu.be/i3XkeWaH7Rg) apresentado pela aluna Isabela Martins.
 
 > Adicionalmente recomendamos a instalação das extensões **Material Icon Theme** e **Simple Ruby ERB**
 
