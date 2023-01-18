@@ -1,5 +1,3 @@
-### Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2 turma 2020-1): [Link](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
-
 # Atalhos
 - [1ª Iteração](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
 - [2ª Iteração](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es#2%C2%BA-itera%C3%A7%C3%A3o)
@@ -20,8 +18,8 @@
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| Data de Início | 09/12/2020|
-| Data de Término| 23/12/2020 |
+| Data de Início | 24/01/2023|
+| Data de Término| 07/02/2023 |
 | Total de Pontos | 19 |
 | Duração | 14 dias |
 | Líder | [Estevam Amorim](https://github.com/EstevamAmorim) |
