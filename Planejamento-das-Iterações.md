@@ -32,7 +32,10 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1 - Item 1 | Descrição da atividade 1 |[#1](https://github.com/ES2-UFPI/QuizMania/issues/1)| x | [Ana Carolina](https://github.com/linasdias)|<ul><li>[x] </li></ul>|
+1 - Item 1 | Implementar página da biblioteca |[#1](https://github.com/ES2-UFPI/Plague.me/issues/1)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
+2 - Item 2 | Implementar perfil do usuário |[#1](https://github.com/ES2-UFPI/Plague.me/issues/1)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
+3 - Item 3 | Implementar página do jogo |[#1](https://github.com/ES2-UFPI/Plague.me/issues/1)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
+4 - Item 4 | Telas da Aplicação no Figma |[#1](https://github.com/ES2-UFPI/Plague.me/issues/1)| x | [Ana Carolina](https://github.com/linasdias)|<ul><li>[x] </li></ul>|
 ...| ... |...| ... |... |<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
