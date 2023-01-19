@@ -16,9 +16,9 @@
 | Descrição | Valor |
 |:--- |:--- |
 | Data de Início | 24/01/2023|
-| Data de Término| 07/02/2023 |
+| Data de Término| 03/02/2023 |
 | Total de Pontos | 00 |
-| Duração | 14 dias |
+| Duração | 10 dias |
 | Líder | [Ana Carolina](https://github.com/linasdias) |
 
 ## Papéis
