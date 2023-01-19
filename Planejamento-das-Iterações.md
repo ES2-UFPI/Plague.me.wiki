@@ -1,7 +1,7 @@
 # Atalhos
-- [1ª Iteração](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
-- [2ª Iteração](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es#2%C2%BA-itera%C3%A7%C3%A3o)
-- [3ª Iteração](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es#3%C2%BA-itera%C3%A7%C3%A3o)
+- [1ª Iteração](https://github.com/ES2-UFPI/Plague.me/wiki/Planejamento-das-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
+- [2ª Iteração](https://github.com/ES2-UFPI/Plague.me/wiki/Planejamento-das-Itera%C3%A7%C3%B5es#2%C2%BA-itera%C3%A7%C3%A3o)
+- [3ª Iteração](https://github.com/ES2-UFPI/Plague.me/wiki/Planejamento-das-Itera%C3%A7%C3%B5es#3%C2%BA-itera%C3%A7%C3%A3o)
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
@@ -17,7 +17,7 @@
 |:--- |:--- |
 | Data de Início | 24/01/2023|
 | Data de Término| 03/02/2023 |
-| Total de Pontos | 00 |
+| Total de Pontos | ND |
 | Duração | 10 dias |
 | Líder | [Ana Carolina](https://github.com/linasdias) |
 
@@ -33,9 +33,9 @@
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
 1 - Item 1 | Implementar página da biblioteca |[#1](https://github.com/ES2-UFPI/Plague.me/issues/1)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-2 - Item 2 | Implementar perfil do usuário |[#1](https://github.com/ES2-UFPI/Plague.me/issues/1)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-3 - Item 3 | Implementar página do jogo |[#1](https://github.com/ES2-UFPI/Plague.me/issues/1)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-4 - Item 4 | Telas da Aplicação no Figma |[#1](https://github.com/ES2-UFPI/Plague.me/issues/1)| x | [Ana Carolina](https://github.com/linasdias)|<ul><li>[x] </li></ul>|
+2 - Item 2 | Implementar perfil do usuário |[#4](https://github.com/ES2-UFPI/Plague.me/issues/4)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
+3 - Item 3 | Implementar página do jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
+4 - Item 4 | Telas da Aplicação no Figma |[#3](https://github.com/ES2-UFPI/Plague.me/issues/3)| x | [Ana Carolina](https://github.com/linasdias)|<ul><li>[x] </li></ul>|
 ...| ... |...| ... |... |<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
