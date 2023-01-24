@@ -8,7 +8,7 @@ Faremos uso das seguintes tecnologias:
 
 # Documentação
 + [Arquitetura do Software](https://github.com/ES2-UFPI/Plague.me/wiki/Arquitetura-do-Software)
-+ [Requisitos do Software](https://docs.google.com/document/d/1H2PzYjt-ckxlL-beoLZcH5NNkXQGzvjDorVIuAvzAWw/edit?usp=sharing)
++ [Requisitos do Software](https://docs.google.com/document/d/1FZTZTdgBhLNS_E4Xoj1ptG0ktXxuQjoeYmDdJqSS-K4/edit?usp=sharing)
 + [Product Backlog](https://docs.google.com/spreadsheets/d/1KyjLX-Wd-54WD4zfB7u9untKN5Biu7rRYtMCibx4yOc/edit?usp=sharing)
 + [Planejamento das Iterações](https://github.com/ES2-UFPI/Plague.me/wiki/Planejamento-das-Iterações)
 
