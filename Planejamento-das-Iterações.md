@@ -34,7 +34,6 @@ PB-3 | Cadastrar um jogo |[#6](https://github.com/ES2-UFPI/Plague.me/issues/6)| 
 PB-3 | Avaliar um jogo |[#7](https://github.com/ES2-UFPI/Plague.me/issues/7)| 1 | [Ana Carolina](https://github.com/linasdias)|<ul><li>[] </li></ul>|
 PB-3 | Criar página dos jogos |[#8](https://github.com/ES2-UFPI/Plague.me/issues/8)| 2 | [Ana Carolina](https://github.com/linasdias) e [Thiago](https://github.com/Thiago-exe)|<ul><li>[] </li></ul>|
 PB-3 | Postar uma promoção de jogo |[#9](https://github.com/ES2-UFPI/Plague.me/issues/9)| 2 | [Gabriel](https://github.com/nyxoop2)|<ul><li>[] </li></ul>|
-PB-3 | Escrever e ler avaliações de jogo |[#10](https://github.com/ES2-UFPI/Plague.me/issues/10)| 2 | [Isabela](https://github.com/belamartinsm)|<ul><li>[] </li></ul>|
 PB-3 | Visualizar promoções de outros usuários |[#11](https://github.com/ES2-UFPI/Plague.me/issues/11)| 1 | [Gabriel](https://github.com/nyxoop2)|<ul><li>[] </li></ul>|
 PB-5 | Busca por categorias |[#12](https://github.com/ES2-UFPI/Plague.me/issues/12)| 4 | [Alexandre](https://github.com/alexjmrf)|<ul><li>[] </li></ul>|
 PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plague.me/issues/13)| 2 | [Alexandre](https://github.com/alexjmrf)|<ul><li>[] </li></ul>|
