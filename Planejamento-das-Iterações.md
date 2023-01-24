@@ -30,14 +30,14 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-PB-3 | Cadastrar um jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-PB-3 | Avaliar um jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-PB-3 | Criar página dos jogos |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-PB-3 | Postar uma promoção de jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-PB-3 | Escrever e ler avaliações de jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-PB-3 | Visualizar promoções de outros usuários |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-PB-5 | Busca por categorias |[#5](https://github.com/ES2-UFPI/Plague.me/issues/5)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
-PB-5 | Listar todos os jogos cadastrados |[#5](https://github.com/ES2-UFPI/Plague.me/issues/5)| x | [TBD](https://github.com/)|<ul><li>[x] </li></ul>|
+PB-3 | Cadastrar um jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[] </li></ul>|
+PB-3 | Avaliar um jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[] </li></ul>|
+PB-3 | Criar página dos jogos |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[] </li></ul>|
+PB-3 | Postar uma promoção de jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[] </li></ul>|
+PB-3 | Escrever e ler avaliações de jogo |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[] </li></ul>|
+PB-3 | Visualizar promoções de outros usuários |[#2](https://github.com/ES2-UFPI/Plague.me/issues/2)| x | [TBD](https://github.com/)|<ul><li>[] </li></ul>|
+PB-5 | Busca por categorias |[#5](https://github.com/ES2-UFPI/Plague.me/issues/5)| x | [TBD](https://github.com/)|<ul><li>[] </li></ul>|
+PB-5 | Listar todos os jogos cadastrados |[#5](https://github.com/ES2-UFPI/Plague.me/issues/5)| x | [TBD](https://github.com/)|<ul><li>[] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
