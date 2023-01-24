@@ -33,7 +33,7 @@ psql -v
 ```
 E se você terá algo parecido com isso:
 
-![iniciando](https://github.com/ES2-UFPI/Plague.me/blob/main/img/imagem_2023-01-15_160205992.png)
+![iniciando](https://github.com/ES2-UFPI/Plague.me/blob/main/imgw/imagem_2023-01-15_160205992.png)
 
 Está tudo pronto para começar.
 ## Persistência local
@@ -62,7 +62,7 @@ E feche o banco de dados com
 ## Persistência e comunicação em servidor
 Para este exemplo, finalmente faremos uso da primeira aplicação rails. O Ruby on Rails proporciona auxílio ao desenvolvimento de uma aplicação web no padrão MVC
  
-![](https://github.com/ES2-UFPI/Plague.me/blob/main/img/imagem_2023-01-15_161422733.png)
+![](https://github.com/ES2-UFPI/Plague.me/blob/main/imgw/imagem_2023-01-15_161422733.png)
 É importante manter o diagrama em mente para entender a organização de pastas e funções de cada uma delas no projeto.
 Basta digitar o comando `rails new example`, onde o 'example' será o nome da aplicação de bolso. 
 
@@ -102,8 +102,8 @@ Descomente a última linha e altere os valores para os seguintes:
 `Ctrl + S` para salvar e feche. 
 Pode iniciar a máquina virtual e tentar de novo. E sua aplicação Rails estará funcionando com o servidor ativo e escutando.
 
-![](https://github.com/ES2-UFPI/Plague.me/blob/main/img/imagem_2023-01-15_173538295.png)
-![](https://github.com/ES2-UFPI/Plague.me/blob/main/img/imagem_2023-01-15_173559259.png)
+![](https://github.com/ES2-UFPI/Plague.me/blob/main/imgw/imagem_2023-01-15_173538295.png)
+![](https://github.com/ES2-UFPI/Plague.me/blob/main/imgw/imagem_2023-01-15_173559259.png)
 
 ## Persistência no servidor
 Criar uma aplicação CRUD em rails como exemplo é simples.
@@ -130,6 +130,6 @@ E a página aparentará a mesma, entretanto na barra de endereços, alterando a 
 
 Terá disponível a seguinte tela:
 
-![](https://github.com/ES2-UFPI/Plague.me/blob/main/img/imagem_2023-01-15_181933364.png)
+![](https://github.com/ES2-UFPI/Plague.me/blob/main/imgw/imagem_2023-01-15_181933364.png)
 
 Pronto! Basta preencher o formulário e salvando as suas entradas de frutas persistirão mesmo após a finalização do servidor!. 
