@@ -41,21 +41,28 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| Ana Carolina | ... | ... |
-| Alexandre Filho | ... | ... |
-| Gabriel Dantas | ... | ... |
-| Isabela Martins | ... | ... |
-| Thiago Brito | ... | ... |
+| Ana Carolina | Executou com êxito, mas com alguma dificuldade, as atividades possíveis | 0.9 |
+| Alexandre Filho | Executou com êxito, mas com alguma dificuldade, as atividades possíveis | 0.6 |
+| Gabriel Dantas | Executou com êxito, mas com alguma dificuldade, as atividades possíveis | 0.7 |
+| Isabela Martins | Executou com êxito, mas com alguma dificuldade, as atividades possíveis | 0.6 |
+| Thiago Brito | Executou com êxito as atividades planejadas e mais | 2.2 |
 
 ## Sprint Review
 
 ### Planejado
 
-- ...
+- Desenvolvimento dos fluxos "Cadastrar um jogo" e "Avaliar um jogo"
+- Desenvolvimento da página de Jogos (modelo individual para cada jogo)
+- Desenvolvimento da parte de "Promoções de Jogos", com cadastro e visualização de Promoções
+- Desenvolver busca por categorias e listagem com todos os jogos cadastrados
+- Criar protótipos dos fluxos e telas no Figma
 
 ### Implementado
 
-- ...
+- Protótipos da tela de Jogos e tela inicial (usuário logado e deslogado no sistema) no Figma.
+- Montagem e distribuição do ambiente de desenvolvimento, seleção das tecnologias, versionamento das bibliotecas e frameworks, escrita os guias, modelagem do diagrama do banco de dados, criação da estrutura das entidades Games e outras, escrita dos relacionamentos e inicialização da base do front-end.
+- Validação do Model.
+- Solução de bugs em Games e implementação de relações.
 
 ## Sprint Retrospective
 
