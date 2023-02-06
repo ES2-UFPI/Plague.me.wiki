@@ -68,12 +68,16 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 
 ### Problemas
 
-- ...
+- Integrantes do grupo tiveram dificuldades significativas de se adaptar às tecnologias utilizadas no projeto.
+- Houveram falhas de comunicação que atrapalharam o desenvolvimento do projeto.
+- Cadastro de Games estava incompleto.
+- Parte do projeto deixou de funcionar durante a apresentação.
 
 ### Ações
 
-- ...
-
+- Integrantes investiram em obtenção de conhecimento sobre a stack, através de cursos e estudo em grupo por videochamada.
+- Integrantes começaram a desenvolver em videochamada e comunicação em texto constante para evitar as falhas citadas.
+- Integrante Alexandre conseguiu resolver parcialmente o problema do Cadastro, melhorando a situação.
 
 ***
 
