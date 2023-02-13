@@ -7,6 +7,7 @@
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 18/01/2023 | 0.1 | Sprint 1: Planejamento | [Ana Carolina](https://github.com/linasdias) |
+| 13/02/2023 | 0.2 | Sprint 2: Planejamento | [Ana Carolina](https://github.com/linasdias) |
 
 # 1º Iteração
 
@@ -82,7 +83,57 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 ***
 
 # 2º Iteração
-...
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 16/02/2023|
+| Data de Término| 02/03/2023 |
+| Total de Pontos | xy |
+| Duração | 14 dias |
+| Líder | [](https://github.com/) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[Thiago Brito](https://github.com/Thiago-exe)|
+| Desenvolvedor e Avaliador |[Alexandre Filho](https://github.com/alexjmrf)|
+| Desenvolvedor e Avaliador |[Isabela Martins](https://github.com/belamartinsm)|
+| Desenvolvedor e Avaliador |[Gabriel Dantas](https://github.com/nyxoop2)|
+
+## História Planejada do Sprint
+| Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|:---|
+PB-x | Ativ 1 |[#6]()| x | Responsável |<ul><li>[] </li></ul>|
+PB-y | Ativ 2 |[#7]()| y | Responsável |<ul><li>[] </li></ul>|
+
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+| Ana Carolina | ... | ... |
+| Alexandre Filho | ... | ... |
+| Gabriel Dantas | ... | ... |
+| Isabela Martins | ... | ... |
+| Thiago Brito | ... | ... |
+
+## Sprint Review
+
+### Planejado
+
+- 
+
+### Implementado
+
+- 
+
+## Sprint Retrospective
+
+### Problemas
+
+- 
+
+### Ações
+
+- 
 
 ***
 
