@@ -108,6 +108,7 @@ PB-2 | Back-end - Perfil do usuário |[#25](https://github.com/ES2-UFPI/Plague.m
 PB-2 | Autenticação - Usuário |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 8 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
 PB-2 | Testes - Usuário |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27)| 3 | [Isabela Martins](https://github.com/belamartinsm) |Não|
 PB-3 | Front-end - Página do jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 8 | [Ana Carolina](https://github.com/linasdias) |Não|
+PB-2 | Back-end - Página do jogo |[#31](https://github.com/ES2-UFPI/Plague.me/issues/31)| 8 | [Gabriel Dantas](https://github.com/nyxoop2) |Não|
 PB-3 | Testes - Página do jogo |[#29](https://github.com/ES2-UFPI/Plague.me/issues/29)| 3 | [Isabela Martins](https://github.com/belamartinsm) |Não|
 N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 8 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
 
