@@ -88,7 +88,7 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 |:--- |:--- |
 | Data de Início | 16/02/2023|
 | Data de Término| 02/03/2023 |
-| Total de Pontos | 86 |
+| Total de Pontos | 258 |
 | Duração | 14 dias |
 | Líder | [Thiago Brito](https://github.com/Thiago-exe) |
 
@@ -104,18 +104,18 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-PB-2 | Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 8 | [Ana Carolina](https://github.com/linasdias) |Não|
-PB-2 | Back-end - Perfil do usuário |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 8 | [Gabriel Dantas](https://github.com/nyxoop2) |Não|
-PB-2 | Sistema de permissões (Autenticação) - Usuário |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 8 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
-PB-2 | Testes - Usuário |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27)| 3 | [Isabela Martins](https://github.com/belamartinsm) |Não|
-PB-3 | Front-end - Página do jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 8 | [Ana Carolina](https://github.com/linasdias) |Não|
-PB-2 | Back-end - Página do jogo |[#31](https://github.com/ES2-UFPI/Plague.me/issues/31)| 8 | [Gabriel Dantas](https://github.com/nyxoop2) |Não|
-PB-3 | Testes - Página do jogo |[#29](https://github.com/ES2-UFPI/Plague.me/issues/29)| 3 | [Isabela Martins](https://github.com/belamartinsm) |Não|
-N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 8 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
-PB-5 | Front-end - Página de busca |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Ana Carolina](https://github.com/linasdias) |Não|
-PB-12 | Front-end - Página do jogo |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Ana Carolina](https://github.com/linasdias) |Não|
-N/A | Algoritmo de recomendação de títulos |[#33](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
-N/A | API de Estatísticas STEAM |[#34](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
+PB-2 | Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
+PB-2 | Back-end - Perfil do usuário |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Não|
+PB-2 | Sistema de permissões (Autenticação) - Usuário |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
+PB-2 | Testes - Usuário |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Não|
+PB-3 | Front-end - Página do jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
+PB-2 | Back-end - Página do jogo |[#31](https://github.com/ES2-UFPI/Plague.me/issues/31)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Não|
+PB-3 | Testes - Página do jogo |[#29](https://github.com/ES2-UFPI/Plague.me/issues/29)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Não|
+N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 24 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
+PB-5 | Front-end - Página de busca |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
+PB-12 | Front-end - Página do jogo |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
+N/A | Algoritmo de recomendação de títulos |[#33](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
+N/A | API de Estatísticas STEAM |[#34](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
