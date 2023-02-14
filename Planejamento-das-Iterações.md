@@ -88,14 +88,14 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 |:--- |:--- |
 | Data de Início | 16/02/2023|
 | Data de Término| 02/03/2023 |
-| Total de Pontos | xy |
+| Total de Pontos | 46 |
 | Duração | 14 dias |
-| Líder | [](https://github.com/) |
+| Líder | [Thiago Brito](https://github.com/Thiago-exe) |
 
 ## Papéis
 | Papel | Nome |
 |:---|:---|
-| Desenvolvedor e Avaliador |[Thiago Brito](https://github.com/Thiago-exe)|
+| Desenvolvedor e Avaliador |[Ana Carolina](https://github.com/linasdias)|
 | Desenvolvedor e Avaliador |[Alexandre Filho](https://github.com/alexjmrf)|
 | Desenvolvedor e Avaliador |[Isabela Martins](https://github.com/belamartinsm)|
 | Desenvolvedor e Avaliador |[Gabriel Dantas](https://github.com/nyxoop2)|
@@ -103,8 +103,13 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-PB-x | Ativ 1 |[#6]()| x | Responsável |<ul><li>[] </li></ul>|
-PB-y | Ativ 2 |[#7]()| y | Responsável |<ul><li>[] </li></ul>|
+PB-2 | Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 8 | [Ana Carolina](https://github.com/linasdias) |<ul><li>[] </li></ul>|
+PB-2 | Back-end - Perfil do usuário |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 8 | [Gabriel Dantas](https://github.com/nyxoop2) |<ul><li>[] </li></ul>|
+PB-2 | Autenticação - Usuário |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 8 | [Thiago Brito](https://github.com/Thiago-exe) |<ul><li>[] </li></ul>|
+PB-2 | Testes - Usuário |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27)| 3 | [Isabela Martins](https://github.com/belamartinsm) |<ul><li>[] </li></ul>|
+PB-3 | Front-end - Página do jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 8 | [Ana Carolina](https://github.com/linasdias) |<ul><li>[] </li></ul>|
+PB-3 | Testes - Página do jogo |[#29](https://github.com/ES2-UFPI/Plague.me/issues/29)| 3 | [Isabela Martins](https://github.com/belamartinsm) |<ul><li>[] </li></ul>|
+N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 8 | [Alexandre Filho](https://github.com/alexjmrf) |<ul><li>[] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
