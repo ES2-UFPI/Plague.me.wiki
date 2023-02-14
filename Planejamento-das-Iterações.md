@@ -115,8 +115,8 @@ N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues
 PB-5 | Front-end - Página de busca |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
 PB-8 | Ferramenta de promoções |[#35](https://github.com/ES2-UFPI/Plague.me/issues/35)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
 PB-12 | Front-end - Página do jogo |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
-N/A | Algoritmo de recomendação de títulos |[#33](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
-N/A | API de Estatísticas STEAM |[#34](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
+PB-6 | Algoritmo de recomendação de títulos |[#33](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
+PB-14 | API de Estatísticas STEAM |[#34](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
