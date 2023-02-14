@@ -95,10 +95,11 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 ## Papéis
 | Papel | Nome |
 |:---|:---|
-| Desenvolvedor e Avaliador |[Ana Carolina](https://github.com/linasdias)|
-| Desenvolvedor e Avaliador |[Alexandre Filho](https://github.com/alexjmrf)|
-| Desenvolvedor e Avaliador |[Isabela Martins](https://github.com/belamartinsm)|
-| Desenvolvedor e Avaliador |[Gabriel Dantas](https://github.com/nyxoop2)|
+| Front-end manager |[Ana Carolina](https://github.com/linasdias)|
+| APIs & Utilities manager |[Alexandre Filho](https://github.com/alexjmrf)|
+| Tests & CI/CD manager |[Isabela Martins](https://github.com/belamartinsm)|
+| Back-end manager |[Gabriel Dantas](https://github.com/nyxoop2)|
+| Team manager & responsável pelo desenvolvimento de ferramentas para os usuários |[Thiago Brito](https://github.com/Thiago-exe)|
 
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
@@ -114,7 +115,7 @@ N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues
 PB-5 | Front-end - Página de busca |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Ana Carolina](https://github.com/linasdias) |Não|
 PB-12 | Front-end - Página do jogo |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Ana Carolina](https://github.com/linasdias) |Não|
 N/A | Algoritmo de recomendação de títulos |[#33](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
-N/A | API de Estatísticas STEAM |[#34](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
+N/A | API de Estatísticas STEAM |[#34](https://github.com/ES2-UFPI/Plague.me/issues/32)| 8 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
