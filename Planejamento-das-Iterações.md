@@ -8,6 +8,7 @@
 | --- | --- | --- | ---|
 | 18/01/2023 | 0.1 | Sprint 1: Planejamento | [Ana Carolina](https://github.com/linasdias) |
 | 13/02/2023 | 0.2 | Sprint 2: Planejamento | [Ana Carolina](https://github.com/linasdias) |
+| 01/03/2023 | 0.2 | Sprint 2: Revisão | [Thiago Santos Brito](https://github.com/thiago-exe) |
 
 # 1º Iteração
 
