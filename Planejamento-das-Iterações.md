@@ -112,7 +112,7 @@ PB-2 | Testes - Usuário |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27)
 PB-3 | Front-end - Página do jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
 PB-2 | Back-end - Página do jogo |[#31](https://github.com/ES2-UFPI/Plague.me/issues/31)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Sim|
 PB-3 | Testes - Página do jogo |[#29](https://github.com/ES2-UFPI/Plague.me/issues/29)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Sim|
-N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 24 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
+N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 3 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
 PB-5 | Front-end - Página de busca |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
 PB-8 | Ferramenta de promoções |[#35](https://github.com/ES2-UFPI/Plague.me/issues/35)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Sim|
 PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/issues/36)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
