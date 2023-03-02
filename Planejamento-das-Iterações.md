@@ -129,21 +129,40 @@ PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/
 
 ### Planejado
 
-- 
+- Desenvolvimento orientado para funcionalidades de usuário
+- Desenvolvimento de Usuários
+- Aprimorar busca por categorias e listagem com todos os jogos cadastrados
+- Usuário criar listas de jogos exclusivo de seu perfil
+- Análise de jogos
+- Avaliar um jogo com um uma nota
+- Adicionar jogos a suas listas
+- Deletar jogos na suas listas
 
 ### Implementado
 
-- 
+- Desenvolvimento orientado para funcionalidades de usuário
+- Desenvolvimento de Usuários
+- Aprimorar busca por categorias e listagem com todos os jogos cadastrados
+- Usuário criar listas de jogos exclusivo de seu perfil
+- Análise de jogos
+- Avaliar um jogo com um uma nota
+- Adicionar jogos a suas listas
+- Deletar jogos na suas listas 
 
 ## Sprint Retrospective
 
 ### Problemas
 
-- 
+- Erros provindos da decisão do ambiente de desenvolvimento virtual foram empecilhos
+- Desenvolvimento não orientado a testes
+- Discrepâncias nas contribuições do grupo
 
 ### Ações
 
-- 
+- Erros de ambiente foram solucionados
+- Implementação da Integração Contínua 
+- Normalização dos testes de aplicação
+- Dedicação maior a disciplina, projeto e trabalho em grupo dos integrantes
 
 ***
 
