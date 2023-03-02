@@ -104,28 +104,26 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-PB-2 | Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
-PB-2 | Back-end - Perfil do usuário |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Não|
-PB-2 | Sistema de permissões (Autenticação) - Usuário |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
+PB-2 | Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
+PB-2 | Back-end - Perfil do usuário |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Sim|
+PB-2 | Sistema de permissões (Autenticação) - Usuário |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Sim|
 PB-2 | Testes - Usuário |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Não|
-PB-3 | Front-end - Página do jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
-PB-2 | Back-end - Página do jogo |[#31](https://github.com/ES2-UFPI/Plague.me/issues/31)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Não|
-PB-3 | Testes - Página do jogo |[#29](https://github.com/ES2-UFPI/Plague.me/issues/29)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Não|
+PB-3 | Front-end - Página do jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
+PB-2 | Back-end - Página do jogo |[#31](https://github.com/ES2-UFPI/Plague.me/issues/31)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Sim|
+PB-3 | Testes - Página do jogo |[#29](https://github.com/ES2-UFPI/Plague.me/issues/29)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Sim|
 N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 24 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
-PB-5 | Front-end - Página de busca |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
-PB-8 | Ferramenta de promoções |[#35](https://github.com/ES2-UFPI/Plague.me/issues/35)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
-PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/issues/36)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
-PB-6 | Algoritmo de recomendação de títulos |[#33](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
-PB-14 | API de Estatísticas STEAM |[#34](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
+PB-5 | Front-end - Página de busca |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
+PB-8 | Ferramenta de promoções |[#35](https://github.com/ES2-UFPI/Plague.me/issues/35)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Sim|
+PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/issues/36)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| Ana Carolina | ... | ... |
-| Alexandre Filho | ... | ... |
-| Gabriel Dantas | ... | ... |
-| Isabela Martins | ... | ... |
-| Thiago Brito | ... | ... |
+| Ana Carolina | Executou com êxito e excelência suas atividades | 1.6 |
+| Alexandre Filho | Deixou a desejar no desempenho | 0.2 |
+| Gabriel Dantas | Executou com êxito as atividades planejadas e MUITO mais | 2 |
+| Isabela Martins | Deixou a desejar no desempenho | 0.2 |
+| Thiago Brito | Executou com êxito as atividades planejadas e auxiliou em outras | 1.0 |
 
 ## Sprint Review
 
