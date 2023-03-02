@@ -123,8 +123,8 @@ PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/
 | Ana Carolina | Executou com êxito e excelência suas atividades | 1.6 |
 | Alexandre Filho | Deixou a desejar no desempenho | 0.2 |
 | Gabriel Dantas | Executou com êxito as atividades planejadas e MUITO mais | 2 |
-| Isabela Martins | Deixou a desejar no desempenho | 0.5 |
-| Thiago Brito | Executou com êxito as atividades planejadas e auxiliou em outras | 0.7 |
+| Isabela Martins | Deixou a desejar no desempenho | 0.4 |
+| Thiago Brito | Executou com êxito as atividades planejadas e auxiliou em outras | 0.8 |
 
 ## Sprint Review
 
