@@ -107,7 +107,7 @@ PB-5 | Listar todos os jogos cadastrados |[#13](https://github.com/ES2-UFPI/Plag
 PB-2 | Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
 PB-2 | Back-end - Perfil do usuário |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Sim|
 PB-2 | Sistema de permissões (Autenticação) - Usuário |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Sim|
-PB-2 | Testes - Usuário |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Não|
+PB-2 | Testes - Usuário |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Sim|
 PB-3 | Front-end - Página do jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 24 | [Ana Carolina](https://github.com/linasdias) |Sim|
 PB-2 | Back-end - Página do jogo |[#31](https://github.com/ES2-UFPI/Plague.me/issues/31)| 24 | [Gabriel Dantas](https://github.com/nyxoop2) |Sim|
 PB-3 | Testes - Página do jogo |[#29](https://github.com/ES2-UFPI/Plague.me/issues/29)| 9 | [Isabela Martins](https://github.com/belamartinsm) |Sim|
