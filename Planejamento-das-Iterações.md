@@ -9,6 +9,7 @@
 | 18/01/2023 | 0.1 | Sprint 1: Planejamento | [Ana Carolina](https://github.com/linasdias) |
 | 13/02/2023 | 0.2 | Sprint 2: Planejamento | [Ana Carolina](https://github.com/linasdias) |
 | 01/03/2023 | 0.2 | Sprint 2: Revisão | [Thiago Santos Brito](https://github.com/thiago-exe) |
+| 10/03/2023 | 0.3 | Sprint 3: Planejamento | [Ana Carolina](https://github.com/linasdias) |
 
 # 1º Iteração
 
@@ -168,4 +169,64 @@ PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/
 ***
 
 # 3º Iteração
-...
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 14/03/2023|
+| Data de Término| 28/03/2023 |
+| Total de Pontos | x |
+| Duração | 14 dias |
+| Líder | [A definir](https://github.com/) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Front-end manager |[Ana Carolina](https://github.com/linasdias)|
+| APIs & Utilities manager |[Alexandre Filho](https://github.com/alexjmrf)|
+| Tests & CI/CD manager |[Isabela Martins](https://github.com/belamartinsm)|
+| Back-end manager |[Gabriel Dantas](https://github.com/nyxoop2)|
+| Team manager & responsável pelo desenvolvimento de ferramentas para os usuários |[Thiago Brito](https://github.com/Thiago-exe)|
+
+## História Planejada do Sprint
+| Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|:---|
+PB-x | Front-end |[#xx](https://github.com/ES2-UFPI/Plague.me/issues/24)| xx | [Int1](https://github.com/) |Sim|
+PB-y | Back-end |[#yy](https://github.com/ES2-UFPI/Plague.me/issues/25)| yy | [Int2](https://github.com/) |Sim|
+PB-z | Sistema de xyz |[#zz](https://github.com/ES2-UFPI/Plague.me/issues/26)| zz | [Int3](https://github.com/) |Sim|
+
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+| Ana Carolina | ... | ... |
+| Alexandre Filho | ... | ... |
+| Gabriel Dantas | ... | ... |
+| Isabela Martins | ... | ... |
+| Thiago Brito | ... | ... |
+
+## Sprint Review
+
+### Planejado
+
+- 
+-
+-
+
+### Implementado
+
+- 
+-
+-
+
+## Sprint Retrospective
+
+### Problemas
+
+- 
+-
+-
+
+### Ações
+
+- 
+-
+-
