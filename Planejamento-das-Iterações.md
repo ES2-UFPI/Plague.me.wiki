@@ -176,7 +176,7 @@ PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/
 | Data de Término| 28/03/2023 |
 | Total de Pontos | x |
 | Duração | 14 dias |
-| Líder | [A definir](https://github.com/) |
+| Líder | [Gabriel Dantas](https://github.com/nyxoop2) |
 
 ## Papéis
 | Papel | Nome |
