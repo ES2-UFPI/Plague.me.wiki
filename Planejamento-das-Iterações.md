@@ -190,7 +190,7 @@ PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-PB-x | Front-end |[#xx](https://github.com/ES2-UFPI/Plague.me/issues/24)| xx | [Int1](https://github.com/) |Sim|
+Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
 PB-y | Back-end |[#yy](https://github.com/ES2-UFPI/Plague.me/issues/25)| yy | [Int2](https://github.com/) |Sim|
 PB-z | Sistema de xyz |[#zz](https://github.com/ES2-UFPI/Plague.me/issues/26)| zz | [Int3](https://github.com/) |Sim|
 
