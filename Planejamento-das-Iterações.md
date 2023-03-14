@@ -184,8 +184,8 @@ PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/
 | Front-end manager |[Ana Carolina](https://github.com/linasdias)|
 | APIs & Utilities manager |[Alexandre Filho](https://github.com/alexjmrf)|
 | Tests & CI/CD manager |[Isabela Martins](https://github.com/belamartinsm)|
-| Back-end manager |[Gabriel Dantas](https://github.com/nyxoop2)|
-| Team manager & responsável pelo desenvolvimento de ferramentas para os usuários |[Thiago Brito](https://github.com/Thiago-exe)|
+| Back-end manager & Team manager |[Gabriel Dantas](https://github.com/nyxoop2)|
+| Responsável pelo desenvolvimento de ferramentas para os usuários e assistente geral |[Thiago Brito](https://github.com/Thiago-exe)|
 
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
@@ -195,6 +195,7 @@ PB-5 | Front-end - Busca |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)
 PB-2 / PB-10 | Back-end - Sistema de amizades e derivados |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 22 | [Gabriel](https://github.com/nyxoop2) |Não|
 PB-1 | Back-end - Organização de jogos como jogados, não jogados e jogos na lista de desejos na biblioteca |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 24 | [Gabriel](https://github.com/nyxoop2) |Não|
 PB-8 | Postar e avaliar promoções postadas |[#35](https://github.com/ES2-UFPI/Plague.me/issues/35)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
+PB-12 | Algoritmo de recomendações |[#35](https://github.com/ES2-UFPI/Plague.me/issues/35)| 24 | [Gabriel](https://github.com/nyxoop2) |Não|
 N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 8 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
 N/A | Testes |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 16 | [Isabela Martins](https://github.com/alexjmrf) |Não|
 
