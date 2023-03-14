@@ -172,7 +172,7 @@ PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| Data de Início | 14/03/2023|
+| Data de Início | 16/03/2023|
 | Data de Término| 28/03/2023 |
 | Total de Pontos | 216 |
 | Duração | 14 dias |
