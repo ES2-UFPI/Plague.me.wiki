@@ -194,6 +194,10 @@ PB-2 | Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.
 PB-5 | Front-end - Busca |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
 PB-2 / PB-10 | Back-end - Sistema de amizades e derivados |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 22 | [Gabriel](https://github.com/nyxoop2) |Não|
 PB-1 | Back-end - Organização de jogos como jogados, não jogados e jogos na lista de desejos na biblioteca |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 24 | [Gabriel](https://github.com/nyxoop2) |Não|
+PB-8 | Postar e avaliar promoções postadas |[#35](https://github.com/ES2-UFPI/Plague.me/issues/35)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
+N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 8 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
+N/A | Testes |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 16 | [Isabela Martins](https://github.com/alexjmrf) |Não|
+
 
 
 ## Avaliação do Desempenho
