@@ -197,7 +197,7 @@ PB-1 | Back-end - Organização de jogos como jogados, não jogados e jogos na l
 PB-8 | Postar e avaliar promoções postadas |[#35](https://github.com/ES2-UFPI/Plague.me/issues/35)| 24 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
 PB-12 | Algoritmo de recomendações |[#33](https://github.com/ES2-UFPI/Plague.me/issues/33)| 24 | [Gabriel](https://github.com/nyxoop2) |Não|
 N/A | Integração Contínua |[#30](https://github.com/ES2-UFPI/Plague.me/issues/30)| 8 | [Alexandre Filho](https://github.com/alexjmrf) |Não|
-N/A | Testes |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27) e [#29](https://github.com/ES2-UFPI/Plague.me/issues/27)| 16 | [Isabela Martins](https://github.com/belamartinsm) |Não|
+N/A | Testes |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27) [#29](https://github.com/ES2-UFPI/Plague.me/issues/27)| 16 | [Isabela Martins](https://github.com/belamartinsm) |Não|
 
 
 
