@@ -191,6 +191,8 @@ PB-4 | Front-end - Página inicial |[#36](https://github.com/ES2-UFPI/Plague.me/
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
 PB-2 | Front-end - Perfil do usuário |[#24](https://github.com/ES2-UFPI/Plague.me/issues/24)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
+PB-3 | Aplicar front-end da página de jogo |[#28](https://github.com/ES2-UFPI/Plague.me/issues/28)| 10 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
+PB-12 | Aplicar front-end da página inicial |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 10 | [Thiago Brito](https://github.com/Thiago-exe) |Não|
 PB-5 | Front-end - Busca |[#32](https://github.com/ES2-UFPI/Plague.me/issues/32)| 24 | [Ana Carolina](https://github.com/linasdias) |Não|
 PB-2 / PB-10 | Back-end - Sistema de amizades e derivados |[#25](https://github.com/ES2-UFPI/Plague.me/issues/25)| 22 | [Gabriel](https://github.com/nyxoop2) |Não|
 PB-1 | Back-end - Organização de jogos como jogados, não jogados e jogos na lista de desejos na biblioteca |[#26](https://github.com/ES2-UFPI/Plague.me/issues/26)| 24 | [Gabriel](https://github.com/nyxoop2) |Não|
