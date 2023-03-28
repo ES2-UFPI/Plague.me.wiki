@@ -236,6 +236,15 @@ N/A | Testes |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27) [#29](https
 - Front-end página usuário
 - Front-end página de jogo
 
+## Refactorings
+| Refactoring | Membro | Issue
+|:---|:---|:---|
+| Refatorando ReviewController | [Gabriel](https://github.com/nyxoop2) | [#64](https://github.com/ES2-UFPI/Plague.me/issues/64) |
+| Refatorando GamesController| [Ana Carolina](https://github.com/linasdias) | [#66](https://github.com/ES2-UFPI/Plague.me/issues/66) |
+| Refatorando Wishlist | [Thiago Brito](https://github.com/Thiago-exe) | [#67](https://github.com/ES2-UFPI/Plague.me/issues/67) |
+| Refatorando FriendRequestController | [Isabela Martins](https://github.com/belamartinsm) | [#69](https://github.com/ES2-UFPI/Plague.me/issues/69) |
+| Refatorando ReviewController| [Alexandre Filho](https://github.com/alexjmrf) | [#70](https://github.com/ES2-UFPI/Plague.me/issues/70) |
+
 ## Sprint Retrospective
 
 ### Problemas
