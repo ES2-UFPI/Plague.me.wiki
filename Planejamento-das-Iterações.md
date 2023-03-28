@@ -206,36 +206,47 @@ N/A | Testes |[#27](https://github.com/ES2-UFPI/Plague.me/issues/27) [#29](https
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| Ana Carolina | ... | ... |
-| Alexandre Filho | ... | ... |
-| Gabriel Dantas | ... | ... |
-| Isabela Martins | ... | ... |
-| Thiago Brito | ... | ... |
+| Ana Carolina | Executou com êxito as atividades planejadas com pequenas ressalvas | 1.2 |
+| Alexandre Filho |  Deixou a desejar no desempenho | 0.5 |
+| Gabriel Dantas | Executou com êxito as atividades planejadas e mais | 1.5 |
+| Isabela Martins | Executou com certo êxito as atividades planejadas | 0.8 |
+| Thiago Brito | Executou com êxito as atividades planejadas com pequenas ressalvas | 1 |
 
 ## Sprint Review
 
 ### Planejado
 
-- 
--
--
+- Desenvolvimento do sistema de amizades e solicitações
+- Desenvolvimento da biblioteca pessoal do usuário
+- Implementação de um algoritmo de recomendação de jogos
+- Implementação de uma lista de desejos do usuário
+- Ferramenta de promoções 
+- Front-end página de busca
+- Front-end página usuário
+- Front-end página de jogo
 
 ### Implementado
 
-- 
--
--
+- Sistema de amizades e solicitações
+- Biblioteca pessoal do usuário
+- Algoritmo de recomendação de jogos
+- Lista de desejos do usuário
+- Dashboard para admin
+- Front-end página de busca
+- Front-end página usuário
+- Front-end página de jogo
 
 ## Sprint Retrospective
 
 ### Problemas
 
-- 
--
--
+- Discrepâncias nas contribuições do grupo
+- Incapacidade da implementação da integração contínua
+- Equívoco quanto ao planejamento da entrega de algumas funcionalidades em termos do tempo necessário 
+
 
 ### Ações
 
-- 
--
--
+- Um estudo mais detalhado e aprofundado que permitiu a implementação da maior parte das funcionalidades por parte do líder da equipe
+- Implementação de diversos testes que antes não existiam
+- Mais atenção às exigências do professor via slack
